@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayfa bulunamadı · afi Yapay Zekâ Defteri</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F7F9FC;color:#1D2330;font:1.05rem/1.6 system-ui,sans-serif;padding:1rem}
+main{max-width:32rem}
+.afi{display:inline-block;background:#1D2330;color:#fff;font-weight:700;font-size:1.4rem;padding:.1rem .6rem;border-radius:.4rem;margin-bottom:1rem}
+a{color:#1B43B8}
+</style>
+</head>
+<body>
+<main>
+<span class="afi">afi</span>
+<h1>Bu sayfa defterde yok.</h1>
+<p>Adres yanlış yazılmış ya da sayfa taşınmış olabilir. <a id="ana" href="/">Defterin başına dön</a>.</p>
+</main>
+<script>
+// Proje sitelerinde (kullanici.github.io/depo-adi/) ana sayfa depo klasörüdür.
+var p = location.pathname.split('/').filter(Boolean);
+if (/\.github\.io$/.test(location.hostname) && p.length) document.getElementById('ana').href = '/' + p[0] + '/';
+</script>
+</body>
+</html>

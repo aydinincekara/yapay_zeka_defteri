@@ -1,0 +1,16 @@
+{
+  "name": "afi Yapay Zekâ Defteri",
+  "short_name": "YZ Defteri",
+  "description": "Yapay zekâ, dil modeli, araç, ajan, MCP ve skill: 6. sınıftan liseye.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F9FC",
+  "theme_color": "#1D2330",
+  "icons": [
+    { "src": "assets/img/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/img/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
